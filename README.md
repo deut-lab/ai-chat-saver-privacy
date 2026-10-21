@@ -51,5 +51,4 @@ Copied text is subject to the operating system’s clipboard settings, including
 Changes and Contact
 
 This policy is updated whenever data processing practices change.
-
 Privacy questions: deutcode@gmail.com.
