@@ -1,19 +1,55 @@
 # AI-Chat Saver — Privacy policy
 
-Last updated: 15 October 2026.
+Last updated: 21 October 2026.
 
-AI-Chat Saver reads the chat you choose when you click an export button. This includes the chat title, page address, messages, links and images. The export also includes the export time. Chat content may include personal information that you put in the chat.
 
-The extension processes chat content on your device and saves it to a file on your computer or copies text to your clipboard. The developer does not collect, receive or store your chat content. No chats or other data are sent to the developer. It has no developer server, ads, analytics or background browsing tracker.
+What Data Is Processed
 
-To include images and page styles in HTML, the extension may request these files from their original sites. Image requests may use your current sign-in with those sites. Those sites receive normal browser request information under their own privacy rules.
+The extension saves the AI conversations selected by the user: titles, page URLs, messages, links, and available images. The library also contains the login credentials for connected accounts, source projects, folders, instructions, tags, bookmarks, summaries, and settings.
 
-If a file cannot be included, the saved HTML may keep an external link. Opening the HTML may request that file from its original site. Following a link in an export opens the linked site.
+Conversation content may include personal and other sensitive information that the user has posted in the conversations themselves.
 
-You choose where to keep exported files and when to delete them. Clipboard content follows your operating system settings, including clipboard history or sync if you use them. Other apps with clipboard access may read copied text.
 
-You can delete saved files, clear the clipboard or remove the extension. Removing the extension does not delete files you saved before.
+Connections and Data Collection
 
-This policy will be updated if the extension's data use changes.
+A single open conversation can be saved manually. Automatic data collection begins once the user connects to the relevant AI service and enables library saving. The user’s existing login credentials for the website are used.
 
-Contact: deutcode@gmail.com.
+Access to websites is requested when features are enabled. To save images from third-party URLs, a separate general access permission for all websites is required. This permission does not include the collection of browsing history from third-party websites.
+
+At the user’s discretion, the titles and links of open Google Docs and Sheets are added to the catalog. Their content is not read.
+
+
+Storage and Sharing
+
+The working library is stored locally in the Chrome profile. Users can save individual conversations, the entire library, and the summary catalog as files, or copy the text to the clipboard.
+
+If the user opts in to Google, the entire library can be saved to the user’s Google Drive. The consolidated Google Sheet contains titles, links, information about how conversations are organized, summaries, results, and keywords. The full text of messages is not uploaded to the consolidated sheet.
+
+Google’s access is limited to files created or authorized for the app within the `drive.file` scope. Authentication is handled by Chrome; Google tokens are not written to the exported library.
+
+When local processing is enabled, conversation texts are transmitted to the Ollama program on the same computer via the address 127.0.0.1. The extension does not send them to an external model provider.
+
+The developer does not receive the contents of the library. The extension does not use the developer’s server, advertising, analytics, or data sales. The data is not used for advertising profiling, credit scoring, or training the developer’s models.
+
+
+Requests to Third-Party Sites
+
+When collecting conversations, the extension accesses connected AI services. To download images, it may access the sites where they are hosted using the user’s current login credentials. These sites receive the standard information included in a network request. 
+
+Saved pages may contain external links. Opening links or external resources triggers requests to the corresponding websites. Google and other services are also subject to their own privacy policies.
+
+
+Management and Deletion
+
+Users can disable services, images, cloud storage, and local processing. Disabling these features does not delete previously saved data.
+
+Data is stored until the user deletes it. Uninstalling the extension deletes its local Chrome database but does not delete downloaded files or data stored in Google Drive. The user must delete these separately. Google permissions can be revoked in the security settings of your Google Account.
+
+Copied text is subject to the operating system’s clipboard settings, including history and synchronization, if enabled.
+
+
+Changes and Contact
+
+This policy is updated whenever data processing practices change.
+
+Privacy questions: deutcode@gmail.com.
