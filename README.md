@@ -1,54 +1,41 @@
 # AI-Chat Saver — Privacy policy
 
-Last updated: 21 October 2026.
+Last updated: 13 December 2026. Applies to version 2.0.52 and later.
 
+## What the extension does
 
-What Data Is Processed
+AI-Chat Saver keeps a personal library of your conversations with AI assistants (ChatGPT, Gemini, Claude, Grok, Google AI Mode) on your own computer. Built from that library, it can also keep a daily diary, a short list of next tasks (the "motivator") and put these tasks into your own Google Calendar.
 
-The extension saves the AI conversations selected by the user: titles, page URLs, messages, links, and available images. The library also contains the login credentials for connected accounts, source projects, folders, instructions, tags, bookmarks, summaries, and settings.
+## What it reads
 
-Conversation content may include personal and other sensitive information that the user has posted in the conversations themselves.
+Chats you save or allow it to collect from the AI sites you are signed in to: titles, addresses, messages, links, images and times. If you turn them on: open WhatsApp Web chats; Telegram chats through your own Telegram login; Claude Code and Codex session files and git commit logs on your computer; a daily list of new or moved project folders on your computer; events of your primary Google Calendar. Chat content may include personal information that you or other people wrote.
 
+## Where it keeps data
 
-Connections and Data Collection
+In the extension's storage in your browser and, if you install the optional helper program, in the folder `%USERPROFILE%\.ai-saver` on your computer. The helper talks to the extension only on your own computer (address 127.0.0.1).
 
-A single open conversation can be saved manually. Automatic data collection begins once the user connects to the relevant AI service and enables library saving. The user’s existing login credentials for the website are used.
+## What leaves your computer, and only when you turn it on
 
-Access to websites is requested when features are enabled. To save images from third-party URLs, a separate general access permission for all websites is required. This permission does not include the collection of browsing history from third-party websites.
+- **Google Drive and Sheets in your own Google account** (scope `drive.file`): a copy of the library, a summary table and the motivator files in the folder "Мотиватор" — the instruction as `CLAUDE.md`, `GEMINI.md`, `AGENTS.md` and the task list as a Markdown file. Access is limited to files this extension creates.
+- **Google Calendar in your own Google account** (scope `calendar.events`), only after you press "Connect Google Calendar": the extension reads events of your primary calendar for the past and next two weeks, so the motivator can see what is overdue and what is planned today. It adds the tasks you named in a motivator talk as 30-minute events with the details from that talk and, for trips, the address and a map link; it moves an existing task instead of adding it twice; it marks a task you reported as done with the gray color and a check mark, and colors tasks by your own labels. It does not delete events and does not touch other calendars.
+- **Google Gemini API with your own key**: chat titles and summaries for grouping and summaries.
+- **Telegram with your own bot**: the diary entry and the morning task message are sent to your own chat.
+- **Claude Code on your computer, under your own subscription**: the day's facts for the diary text.
+- To include images and styles in saved HTML, the extension may request them from their original sites, which may use your sign-in with those sites.
 
-At the user’s discretion, the titles and links of open Google Docs and Sheets are added to the catalog. Their content is not read.
+The developer has no server and does not collect, receive or store your chats, diary, tasks, calendar events, keys or any other data. There are no ads, analytics or tracking. Keys you enter (Gemini key, Telegram bot token) are stored only on your device and sent only to the service they belong to. Google sign-in is handled by Chrome; Google tokens are not written to exported files.
 
+## Google user data
 
-Storage and Sharing
+AI-Chat Saver's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Google Drive and Google Calendar data is used only to provide the features described above to you, is not transferred to anyone else, is not used for advertising, and is not read by humans. It is not used to develop, improve or train generalized AI or machine learning models.
 
-The working library is stored locally in the Chrome profile. Users can save individual conversations, the entire library, and the summary catalog as files, or copy the text to the clipboard.
+## Your control
 
-If the user opts in to Google, the entire library can be saved to the user’s Google Drive. The consolidated Google Sheet contains titles, links, information about how conversations are organized, summaries, results, and keywords. The full text of messages is not uploaded to the consolidated sheet.
+Every source and every transfer above is off until you turn it on in the settings, and you can turn it off at any time. You can delete chats, export the library to a file, remove the helper with one checkbox, and remove the extension. Removing the extension deletes its browser storage; files you saved, your Google Drive files and your calendar events stay until you delete them. You can revoke Google access at any time in your Google Account under Security, "Third-party apps with account access".
 
-Google’s access is limited to files created or authorized for the app within the `drive.file` scope. Authentication is handled by Chrome; Google tokens are not written to the exported library.
+Copied text is subject to your operating system's clipboard settings, including history and sync, if enabled.
 
-When local processing is enabled, conversation texts are transmitted to the Ollama program on the same computer via the address 127.0.0.1. The extension does not send them to an external model provider.
+## Changes and contact
 
-The developer does not receive the contents of the library. The extension does not use the developer’s server, advertising, analytics, or data sales. The data is not used for advertising profiling, credit scoring, or training the developer’s models.
-
-
-Requests to Third-Party Sites
-
-When collecting conversations, the extension accesses connected AI services. To download images, it may access the sites where they are hosted using the user’s current login credentials. These sites receive the standard information included in a network request. 
-
-Saved pages may contain external links. Opening links or external resources triggers requests to the corresponding websites. Google and other services are also subject to their own privacy policies.
-
-
-Management and Deletion
-
-Users can disable services, images, cloud storage, and local processing. Disabling these features does not delete previously saved data.
-
-Data is stored until the user deletes it. Uninstalling the extension deletes its local Chrome database but does not delete downloaded files or data stored in Google Drive. The user must delete these separately. Google permissions can be revoked in the security settings of your Google Account.
-
-Copied text is subject to the operating system’s clipboard settings, including history and synchronization, if enabled.
-
-
-Changes and Contact
-
-This policy is updated whenever data processing practices change.
+This policy will be updated with a new date if data use changes.
 Privacy questions: deutcode@gmail.com.
