@@ -1,6 +1,6 @@
 # AI-Chat Saver — Privacy policy
 
-Last updated: 13 December 2026. Applies to version 2.0.52 and later.
+Last updated: 13 December 2026. Applies to version 2.0.54 and later.
 
 ## What the extension does
 
@@ -17,7 +17,8 @@ In the extension's storage in your browser and, if you install the optional help
 ## What leaves your computer, and only when you turn it on
 
 - **Google Drive and Sheets in your own Google account** (scope `drive.file`): a copy of the library, a summary table and the motivator files in the folder "Мотиватор" — the instruction as `CLAUDE.md`, `GEMINI.md`, `AGENTS.md` and the task list as a Markdown file. Access is limited to files this extension creates.
-- **Google Calendar in your own Google account** (scope `calendar.events`), only after you press "Connect Google Calendar": the extension reads events of your primary calendar for the past and next two weeks, so the motivator can see what is overdue and what is planned today. It adds the tasks you named in a motivator talk as 30-minute events with the details from that talk and, for trips, the address and a map link; it moves an existing task instead of adding it twice; it marks a task you reported as done with the gray color and a check mark, and colors tasks by your own labels. It does not delete events and does not touch other calendars.
+- **Google Calendar in your own Google account** (scope `calendar.events`), only after you connect it in the settings: the extension reads your calendar, adds the tasks you named in a motivator talk and changes your own events when you ask it to. It does not touch other calendars.
+- **On the Google Calendar page** (calendar.google.com) the extension adds its own buttons and views for your own events. They act only when you press them, and you can turn them off in the settings. Marks, colors and their names are kept in the extension's Chrome storage; Chrome may sync part of it between your computers through your own Google account if Chrome sync is on.
 - **Google Gemini API with your own key**: chat titles and summaries for grouping and summaries.
 - **Telegram with your own bot**: the diary entry and the morning task message are sent to your own chat.
 - **Claude Code on your computer, under your own subscription**: the day's facts for the diary text.
