@@ -1,8 +1,8 @@
-# AI Saver Calendar: Privacy policy
+# Google Calendar To Do & Color: Privacy policy
 
 Last updated: 31 December 2026.
 
-AI Saver Calendar lets you use your own Google Calendar as a to-do list.
+Google Calendar To Do & Color lets you use your own Google Calendar as a to-do list.
 
 **What it uses.** After you connect Google Calendar, the extension reads and changes events in your calendar, at your request and to keep its views up to date. Events may include personal information that you or other people wrote there.
 
